@@ -39,8 +39,8 @@ Cognitive-postural dual-task assessment. Four load cells and two IMU sensors at 
 </td>
 <td width="33%" valign="top">
 
-### POS for a clothing store
-Point of sale: products by size and colour, live stock, barcode labels, invoices on thermal printers, suppliers, reports.
+### POS and ERP systems
+Point of sale, inventory and back office for retail. Products by type, size and colour, live stock, barcode generation and label printing, invoices on thermal printers, supplier and customer records, sales and profit reports.
 
 `C#` `WPF` `SQL Server`
 
