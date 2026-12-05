@@ -29,12 +29,12 @@ I build systems end to end: Windows desktop apps in C# and WPF, web apps on ASP.
 <tr>
 <td width="33%" valign="top">
 
-### CPII
-Cognitive-postural dual-task assessment. Four load cells and two IMU sensors at 25 Hz; centre of pressure, RMS, max angular velocity, dual-task cost, reaction time.
+### Fada
+Full website: interface, ASP.NET Core MVC backend, database, responsive front end, deployed with its own domain and HTTPS.
 
-`C#` `WPF` `sensors`
+`ASP.NET Core MVC` `SQL Server`
 
-[View project](https://mostaql.com/portfolio/3924210)
+[View project](https://fada-silver.com/)
 
 </td>
 <td width="33%" valign="top">
@@ -49,12 +49,12 @@ Point of sale, inventory and back office for retail. Products by type, size and 
 </td>
 <td width="33%" valign="top">
 
-### Fada
-Full website: interface, ASP.NET Core MVC backend, database, responsive front end, deployed with its own domain and HTTPS.
+### CPII
+Cognitive-postural dual-task assessment. Four load cells and two IMU sensors at 25 Hz; centre of pressure, RMS, max angular velocity, dual-task cost, reaction time.
 
-`ASP.NET Core MVC` `SQL Server`
+`C#` `WPF` `sensors`
 
-[View project](https://fada-silver.com/)
+[View project](https://mostaql.com/portfolio/3924210)
 
 </td>
 </tr>
