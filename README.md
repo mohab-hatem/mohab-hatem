@@ -30,7 +30,7 @@ I build systems end to end: Windows desktop apps in C# and WPF, web apps on ASP.
 <td width="33%" valign="top">
 
 ### Fada
-Full website: interface, ASP.NET Core MVC backend, database, responsive front end, deployed with its own domain and HTTPS.
+Luxury e-commerce store for a sterling silver jewelry brand. Bilingual storefront in English and Arabic, curated collections, EGP pricing, and an NFC gift feature that ties each piece to a personal memory.
 
 `ASP.NET Core MVC` `SQL Server`
 
