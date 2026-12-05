@@ -54,7 +54,7 @@ Full website: interface, ASP.NET Core MVC backend, database, responsive front en
 
 `ASP.NET Core MVC` `SQL Server`
 
-[View project](https://mostaql.com/portfolio/3924185)
+[View project](https://fada-silver.com/)
 
 </td>
 </tr>
