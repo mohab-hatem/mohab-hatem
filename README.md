@@ -72,8 +72,3 @@ Full website: interface, ASP.NET Core MVC backend, database, responsive front en
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Releases
-
-- [WpfPOS](https://github.com/mohab-hatem/WpfPOS-Releases/releases): desktop point of sale for retail
-- [SPOT](https://github.com/mohab-hatem/Beverages-Releases/releases): release channel for the SPOT app
