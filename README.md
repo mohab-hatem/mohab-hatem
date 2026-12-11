@@ -34,7 +34,7 @@ Built with C# and WPF on SQL Server. The shop installs it once, and the app upda
 
 `C#` `WPF` `SQL Server`
 
-[View project](https://mohab-hatem.vercel.app/projects/clothing-store-pos) · [Mostaql](https://mostaql.com/portfolio/3924190)
+[View project](https://mohab-hatem.vercel.app/projects/clothing-store-pos)
 
 ### Café POS and Management System
 A café's day depends on two things: speed at the counter, and clarity at closing. Orders are taken while a queue is waiting, orders stay open until the customer leaves, and at the end of the night the owner needs to know what was sold and what was actually earned. Paper tickets and spreadsheets make that slow and easy to get wrong.
@@ -56,7 +56,7 @@ The store runs on ASP.NET Core MVC with SQL Server: a catalogue with collections
 
 `ASP.NET Core MVC` `SQL Server`
 
-[View project](https://fada-silver.com/)
+[View project](https://mohab-hatem.vercel.app/projects/fada-silver) · [Live site](https://fada-silver.com/)
 
 ### Silver Shop Management System
 A silver shop does not price its stock like a normal retailer. A piece is worth its weight in a given purity plus a making charge, and the shop needs to know how many grams it is holding per category, not just how many pieces.
@@ -67,7 +67,7 @@ The panel is Arabic-first with a full English version and correct RTL, built wit
 
 `ASP.NET Core` `SQL Server`
 
-[View project](https://silver.runasp.net/)
+[View project](https://mohab-hatem.vercel.app/projects/silver-shop-system) · [Live site](https://silver.runasp.net/)
 
 ### Gold Shop Management System
 Gold moves with the market every day, and a gold shop has to buy, sell and price against a rate that changes while the shop is open. Weight is in grams, value is in karats, and the same piece is worth something different tomorrow.
@@ -78,7 +78,7 @@ Built with ASP.NET Core and SQL Server, with an Arabic and English interface.
 
 `ASP.NET Core` `SQL Server`
 
-[View project](https://blue-gold.runasp.net/)
+[View project](https://mohab-hatem.vercel.app/projects/gold-shop-system) · [Live site](https://blue-gold.runasp.net/)
 
 ### NFC Memory Pages for Jewellery Pieces
 A piece of jewellery carries a story, and a paper card gets lost. This product gives every piece a page of its own: a personal page built from the client's photos and words, opened by tapping the NFC tag inside the box with a phone.
@@ -96,7 +96,7 @@ Built with C# and WPF.
 
 `C#` `WPF` `sensors`
 
-[View project](https://mohab-hatem.vercel.app/projects/cpii-dual-task-assessment) · [Mostaql](https://mostaql.com/portfolio/3924210)
+[View project](https://mohab-hatem.vercel.app/projects/cpii-dual-task-assessment)
 
 ## Toolbox
 
