@@ -31,6 +31,7 @@ A clothing shop sells the same item in several sizes and colours, and that is wh
 This desktop application tracks every product by size and colour, keeps live stock as sales come in, prints barcodes and labels for new items, and issues invoices on a thermal printer. It also keeps supplier and customer records, and reports on sales and profit.
 
 Built with C# and WPF on SQL Server. The shop installs it once, and the app updates itself from GitHub Releases, so new versions arrive without anyone visiting the shop.
+
 `C#` `WPF` `SQL Server`
 
 [View project](https://mohab-hatem.vercel.app/projects/clothing-store-pos) · [Mostaql](https://mostaql.com/portfolio/3924190)
@@ -43,6 +44,7 @@ This is a Windows desktop system that runs the counter and the back office in on
 Built in C# with WPF on SQL Server, with products, orders and sales held in a relational database rather than a local file.
 
 It runs on the same foundation as the retail POS I built for a clothing store: one structure for products, invoices and reporting, adapted to how the business actually sells.
+
 `C#` `WPF` `SQL Server`
 
 [View project](https://mohab-hatem.vercel.app/projects/cafe-pos)
@@ -51,6 +53,7 @@ It runs on the same foundation as the retail POS I built for a clothing store: o
 Fada needed a store that sells silver jewellery in Egypt and speaks to customers in both English and Arabic. Arabic here means more than translated labels: the layout has to read right to left, and prices, product details and checkout have to work in both directions.
 
 The store runs on ASP.NET Core MVC with SQL Server: a catalogue with collections and product pages, cart and checkout, online payment, and prices in EGP. Content and interface are managed in both languages, with the Arabic written as Arabic rather than translated from the English.
+
 `ASP.NET Core MVC` `SQL Server`
 
 [View project](https://fada-silver.com/)
@@ -61,6 +64,7 @@ A silver shop does not price its stock like a normal retailer. A piece is worth 
 Blue Silver is an admin panel for one shop that handles exactly that. The catalogue is priced by silver purity, weight and making charge, and stock is counted in grams per category. It records direct sales, buys and sells scrap with its own stock, tracks expenses, keeps suppliers and their debts, and maintains a silver-inventory ledger. Profit-and-loss reports close the loop.
 
 The panel is Arabic-first with a full English version and correct RTL, built with ASP.NET Core and SQL Server.
+
 `ASP.NET Core` `SQL Server`
 
 [View project](https://silver.runasp.net/)
@@ -71,6 +75,7 @@ Gold moves with the market every day, and a gold shop has to buy, sell and price
 The system keeps the daily gold price for 18, 21, 22 and 24 karats and values everything from it: products by karat and weight, a POS that issues invoices, and scrap buying and selling. It also covers raw-gold inventory, the treasury, staff roles and permissions, and VAT and e-invoice settings.
 
 Built with ASP.NET Core and SQL Server, with an Arabic and English interface.
+
 `ASP.NET Core` `SQL Server`
 
 [View project](https://blue-gold.runasp.net/)
@@ -88,6 +93,7 @@ Assessing balance while a patient is doing a mental task is hard to do by hand: 
 CPII is a desktop system that reads four load cells and two IMU sensors at 25 readings per second, processes the signals, and turns them into clinical indicators: centre of pressure, RMS, maximum angular velocity, dual-task cost and reaction time.
 
 Built with C# and WPF.
+
 `C#` `WPF` `sensors`
 
 [View project](https://mohab-hatem.vercel.app/projects/cpii-dual-task-assessment) · [Mostaql](https://mostaql.com/portfolio/3924210)
